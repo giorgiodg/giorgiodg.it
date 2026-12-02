@@ -4,7 +4,7 @@ import { HOME } from "@consts";
 import sanitizeHtml from "sanitize-html";
 
 import MarkdownIt from "markdown-it";
-const parser = new MarkdownIt();
+const parser = new MarkdownIt({ html: true });
 
 type Context = {
   site: string;
