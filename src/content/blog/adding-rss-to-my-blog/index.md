@@ -21,7 +21,7 @@ Although the Google Reader alternatives were pretty good, the rise of social med
 Unfortunately, compared to the past, many websites no longer offer their content as RSS feeds, or this is not made explicit.  
 Sometimes you need to inspect the page source code to find the proper URL to add it to the reader.  
 Fortunately, the wide use of WordPress has helped to keep the availability of RSS feeds fairly high, as WordPress generates them by default. This makes it very convenient to follow websites built with WordPress via RSS.  
-However, some authors have ditched WordPress in favour of other solutions, such as static websites built with [Astro](/welcome-to-my-new-website), Jekyll or Eleventy which generally don't enable RSS feeds by default.
+However, some authors have ditched WordPress in favour of other solutions, such as static websites built with [Astro](/blog/welcome-to-my-new-website), Jekyll or Eleventy which generally don't enable RSS feeds by default.
 
 ## So why talk about it in 2026?  
 
